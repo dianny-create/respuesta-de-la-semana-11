@@ -1,0 +1,5 @@
+1:el ciudadano inglesa al sistema y crea una nueva peticion 
+2: el usuario escribe el titulo y la ddescripcion de la peticion 
+3: el sistema guarda la peticion en la base de datos 
+4: otros ciudadanos pueden ver la peticion y apoyarla con un clic 
+5: el sistema registra y cuenta automaticamente los apoyos recibidos

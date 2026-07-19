@@ -1,0 +1,15 @@
+Entidad: Causa
+- id
+- titulo
+- descripcion
+- fecha
+
+Sirve para guardar la información principal de cada petición creada por un ciudadano.
+
+Entidad: Apoyo
+- id
+- causa_id
+- nombre
+- fecha
+
+Sirve para registrar los ciudadanos que apoyan una causa y la fecha en que dieron su apoyo.

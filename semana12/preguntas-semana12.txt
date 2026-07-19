@@ -1,0 +1,11 @@
+pregunta:¿Qué representa el sistema “Petición en 3 Clics”?
+respuesta:B
+
+pregunta:¿Cuál es el propósito de generar un documento PDF automáticamente en una plataforma?
+respuesta:B
+
+pregunta:¿Por qué es importante minimizar los datos personales en sistemas comunitarios?
+respuesta:A
+
+pregunta:¿Qué función puede cumplir n8n o Telegram en una plataforma comunitaria?
+respuesta:A

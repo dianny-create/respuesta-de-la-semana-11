@@ -1,0 +1,5 @@
+Evento: cuando un ciudadano crea una nueva petición en la plataforma.
+
+Mensaje: “Se ha registrado una nueva petición en Petición en 3 Clics.”
+
+Información que no debe enviarse: cédulas, teléfonos, direcciones, correos electrónicos, contraseñas y comentarios privados de los usuarios.
